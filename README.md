@@ -76,6 +76,7 @@ We encourage contributions from the community, so if you have a favorite develop
 
 #### Developer Utilities
 
+  - [Developer Tools Hub](https://optimize-overseas.github.io/autonomousbot/) - 33 free web-based developer utilities: JSON formatter, password generator, UUID generator, regex tester, Base64 encoder, hash generator, QR code maker, and more. No signup, works offline.
   - [ToolHover](https://toolhover.com) - Free online developer utilities including JSON formatter & validator, password generator, hash
   generator, Base64 encoder/decoder, text counter & converter, and QR code generator.
 

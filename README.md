@@ -332,6 +332,7 @@ We encourage contributions from the community, so if you have a favorite develop
 
 - [Confluence](https://www.atlassian.com/software/confluence): A collaboration software used to create, organize, and discuss work with your team. Provides a range of features for managing and sharing knowledge. Available on the cloud and on-premise.
 - [Notion](https://www.notion.so/): A powerful productivity and knowledge management tool used to organize and share information with your team. Provides a range of features for taking notes, managing projects, and collaborating on documents. Available on the web and on desktop.
+- [BragDoc](https://www.bragdoc.ai/) - CLI that extracts achievements from Git commits for performance reviews. Available on the web and as a CLI.
 
 ### CI
 
